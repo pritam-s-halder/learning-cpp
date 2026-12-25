@@ -28,8 +28,8 @@ int search(vector<int> &A, int target) {
 }
 
 int main() {
-    vector<int> arr = {6, 7, 0, 1, 2, 3, 4, 5};
-    int target = 2;
-    cout << search(arr, target) << endl;   // prints 4
+    vector<int> arr = {2, 3, 4, 5, 6, 7, 0, 1};
+    int target = 3;
+    cout << search(arr, target) << endl;
     return 0;
 }
